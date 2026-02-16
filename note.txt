@@ -1,0 +1,50 @@
+Transform: This is simply the change of state of a particular element on our web page
+transition
+Rotate: Give a cyclic motion to an element
+Translate: To move an element from one place to another
+Scale: To increase my element or reduce the size
+
+
+filter:
+blur: 2px especially when using background image instead of linear gradient
+brightness: 1 is default, but when it goes below 1 it becomes dull and above 1 becomes sharp
+Grayscale: 100% especialy when you want to turn your image to white and black
+constrast: 100% is default, but above 100 make it sharp
+sepia:
+invert:100%, 30%, 90%
+hue-rotate:
+
+1. INTER-LINKS-
+
+animation: name duration timing-function delay iteration-count direction fill-mode;
+  animation-name: ;
+  animation-duration: 2s;
+  animation-timing-function: linear;
+  /* animation-delay: 1s; */
+  animation-iteration-count: infinite;
+
+@keyframes name 
+  from{
+    transform: translate(0px, 0px);
+
+  }
+  to{
+    transform: translate(1800px, 0px);
+  }
+
+
+  RWD- RESPONSIVE WEB DESIGN
+  Responsiveness simply means making your website display accurately on all screen sizes
+
+
+    @media screen and (max-width:480px) 
+    
+    @media {min-width:0px} and (max-width:480px) 
+
+
+
+
+
+
+
+   @media (min-width:481px) and (max-width:768px) 

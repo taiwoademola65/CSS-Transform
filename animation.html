@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animation</title>
+  <style>
+    * {
+      margin: 0px;
+      padding: 0px;
+      box-sizing: border-box;
+    }
+
+    .animation {
+      background-color: rebeccapurple;
+      width: 100px;
+      height: 100px;
+      color: white;
+      padding: 20px 10px;
+    }
+
+    .animation {
+      animation: name duration timing-function delay iteration-count direction fill-mode;
+
+      animation-name: car;
+      animation-duration: 10s;
+      animation-timing-function: linear;
+      animation-delay: 1s;
+      animation-iteration-count: infinite;
+      animation-direction: alternate;
+      animation-fill-mode: none;
+    }
+
+    /* @keyframes car {
+      from{
+        transform: translate(0);
+      }
+      to{
+        transform: translate(1000px);
+      }
+    } */
+
+    @keyframes car {
+      0% {
+        transform: translate(0, 0);
+      }
+
+      25% {
+        transform: translate(1520px, 0px);
+      }
+
+      50% {
+        transform: translate(1520px, 470px);
+      }
+
+      75% {
+        transform: translate(0px, 470px);
+      }
+
+      100% {
+        transform: translate(0px, 0px);
+      }
+    }
+
+   
+  </style>
+</head>
+
+<body>
+  <!-- <h1>ANIMATION</h1> -->
+  <div class="animation">Welcome to Animation
+  </div>
+</body>
+
+</html>
